@@ -2,20 +2,17 @@
 
 **The first code quality standard designed for AI-assisted development.**
 
-> *"Every builder, founder, and engineering leader shipping AI-generated code right now faces a choice: treat dark code as an organizational discipline problem, or keep driving with the headlights off."*  
-> — **Nate B. Jones**, [AI News & Strategy Daily Podcast](https://podcasts.apple.com/us/podcast/i-looked-at-amazon-after-they-fired-16-000-engineers/id1877109372?i=1000761163022)
+> *"AI generates code faster than humans can review it. Without standards, codebases become unmaintainable."*
 
 ---
 
 ## 🚨 **Why This Exists**
 
-**Inspired by:** The April 2026 "Dark Code" crisis discussed by Nate B. Jones, where Amazon fired 16,000 engineers after AI wrote code nobody fully understood.
-
 **The Problem:**
 - AI generates code faster than humans can review it
 - Traditional code standards don't address AI-specific issues
 - "Dark code" (unclear, untraceable, unreasoned) is spreading through codebases
-- Companies are facing an **organizational capability crisis**, not just a quality problem
+- Teams are facing **comprehension gaps** when AI writes the first draft
 
 **The Solution:**
 A comprehensive checklist + documentation standard that forces **comprehension before code exists**.
@@ -178,23 +175,7 @@ def calculate_total_discount(price: float, discount_rate: float) -> float:
 
 ---
 
-## 🎯 **Market Context**
-
-**April 2026:** Amazon fired 16,000 engineers after AI-generated code created an organizational comprehension crisis.
-
-**The Lesson:** AI writes code faster than humans can understand it. Without standards, codebases become unmaintainable.
-
-**Our Answer:** The Transparent Code Standard forces comprehension at every step — before code exists, during generation, and at review time.
-
----
-
 ## 📚 **Inspirations & Credits**
-
-### **Primary Inspiration:**
-- **Nate B. Jones** — [AI News & Strategy Daily Podcast](https://podcasts.apple.com/us/podcast/i-looked-at-amazon-after-they-fired-16-000-engineers/id1877109372?i=1000761163022) (April 13, 2026)
-  - Episode: "I Looked At Amazon After They Fired 16,000 Engineers. Their AI Broke Everything."
-  - Key insight: Dark code is an organizational capability crisis, not just a quality problem
-  - Solution framework: Spec-driven development, self-describing systems, comprehension gates
 
 ### **Industry Standards:**
 - Google Code Review Guide — https://google.github.io/eng-practices/
@@ -257,8 +238,6 @@ This is a living standard. As AI coding evolves, so should this.
 **LinkedIn:** https://linkedin.com/company/solutions-by-vance  
 **YouTube:** https://www.youtube.com/@SolutionsbyVance  
 **Gumroad:** https://nealvance.gumroad.com/
-
-**Special thanks to Nate B. Jones** for the inspiration and framework that made this possible.
 
 ---
 
